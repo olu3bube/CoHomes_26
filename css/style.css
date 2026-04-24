@@ -1,0 +1,93 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  position: relative;
+}
+.first_section{
+  background-image: url(../images/Background_image.png);
+  height: 576px;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.overlay{
+  position: absolute;
+  background-color: #00000073;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 10;
+  
+}
+nav{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-inline: 56px;
+  z-index: 20;
+  position: relative;
+}
+
+.nav_links a, .action_btns a{
+  color:white;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.nav_links a{
+  padding-inline: 13px;
+  align-items: center;
+  gap: 20px;
+}
+
+.action_btns a{
+  padding: 10px 33px;
+}
+
+.Login{
+  border: 1px solid white;
+  border-radius: 5px;
+}
+
+.Register{
+  background-color: firebrick;
+  border-radius: 5px;
+}
+
+.action_btns{
+  display: flex;
+  gap: 25px;
+}
+
+.hero{
+  font-weight: 700;
+  margin-left: 57px;
+  padding-top: 110px;
+  z-index: 20;
+  position: relative;
+}
+.Hero-images{
+  display: flex;
+  gap: 18px;
+}
+
+.Hero-images img{
+  width: 87px;
+  height: 90px;
+  margin-top: 25px;
+}
+
+.hero h1{
+  font-size: 40px;
+  color: cadetblue;
+}
+
+.hero p{
+  font-size: 16px;
+}
